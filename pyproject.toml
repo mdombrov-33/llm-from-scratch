@@ -1,0 +1,10 @@
+[project]
+name = "llm-from-scratch"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "tiktoken>=0.14.0",
+    "torch>=2.15.0",
+    "torchaudio>=2.11.1",
+    "torchvision>=0.29.2",
+]
